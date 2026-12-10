@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#0b1220">
+    <title>Register</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; }
+        html, body { margin: 0; padding: 0; }
+
+        body {
+            min-height: 100vh;
+            min-height: 100dvh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 16px;
+            font-family: Arial, sans-serif;
+            background-color: #0b1220;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            background: url("{{ url_for('static', filename='log.png.jpg') }}") center / cover no-repeat;
+        }
+        @media (max-width: 768px) {
+            body::before {
+                background-image:
+                    url("{{ url_for('static', filename='moblog.jpg') }}"),
+                    url("{{ url_for('static', filename='log.png.jpg') }}");
+            }
+        }
+
+        .reg-box {
+            width: 100%;
+            max-width: 420px;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 40px 28px;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+            -webkit-backdrop-filter: blur(8px);
+            backdrop-filter: blur(8px);
+        }
+        @media (min-width: 600px) { .reg-box { padding: 56px 48px; } }
+
+        h1 {
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            color: #000;
+            margin: 0 0 20px;
+        }
+
+        .field {
+            display: block;
+            width: 100%;
+            margin: 12px 0;
+            padding: 13px 14px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            color: #111;
+            background: rgba(255, 255, 255, 0.85);
+        }
+        .field:focus { outline: 2px solid #0072ff; }
+
+        .hint, .show {
+            font-size: 14px;
+            color: #fff;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
+        }
+        .hint { margin: -4px 0 8px; text-align: left; }
+        .show { display: flex; align-items: center; gap: 8px; margin: 4px 0 8px; cursor: pointer; }
+
+        button {
+            width: 100%;
+            min-height: 48px;
+            margin-top: 10px;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            background: linear-gradient(45deg, #0072ff, #003a99);
+            color: #fff;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover { background: linear-gradient(45deg, #0a84ff, #0050c8); }
+        button:disabled { opacity: 0.7; cursor: wait; }
+
+        p { margin-top: 18px; color: #fff; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7); }
+        p a { color: #000; text-decoration: none; font-weight: bold; text-shadow: none; }
+        p a:hover { text-decoration: underline; color: #1efff4; }
+
+        .flashes { list-style: none; padding: 0; margin: 0 0 15px; }
+        .flashes li {
+            background: rgba(200, 0, 0, 0.8);
+            color: #fff;
+            padding: 10px;
+            margin-bottom: 5px;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+        .flashes li.success { background: rgba(0, 140, 60, 0.85); }
+    </style>
+</head>
+<body>
+    <div class="reg-box">
+        <h1>Register</h1>
+
+        {# Your old page showed NO error messages, so a short password just reloaded the page silently #}
+        {% with messages = get_flashed_messages(with_categories=true) %}
+          {% if messages %}
+            <ul class="flashes">
+              {% for category, message in messages %}
+                <li class="{{ category }}">{{ message }}</li>
+              {% endfor %}
+            </ul>
+          {% elif error %}
+            <ul class="flashes"><li class="error">{{ error }}</li></ul>
+          {% endif %}
+        {% endwith %}
+
+        <form method="POST" id="regForm">
+            <input class="field" type="text" id="name" name="username" placeholder="Username"
+                   value="{{ request.form.get('username', '') }}" required minlength="2" maxlength="40"
+                   autocomplete="nickname" autocapitalize="words" spellcheck="false">
+            <input class="field" type="email" id="email" name="email" placeholder="Email"
+                   value="{{ request.form.get('email', '') }}" required maxlength="120"
+                   autocomplete="email" inputmode="email"
+                   autocapitalize="none" autocorrect="off" spellcheck="false">
+            <input class="field" type="password" id="pass" name="password" placeholder="Password" required
+                   minlength="8" autocomplete="new-password" autocapitalize="none" autocorrect="off">
+            <div class="hint">At least 8 characters</div>
+            <label class="show"><input type="checkbox" id="showpw"> Show password</label>
+            <button type="submit" id="submitBtn">Register</button>
+        </form>
+
+        <p>Already have an account? <a href="{{ url_for('login') }}">Login</a></p>
+    </div>
+
+    <script>
+        var pass = document.getElementById('pass');
+        document.getElementById('showpw').addEventListener('change', function (e) {
+            pass.type = e.target.checked ? 'text' : 'password';
+        });
+        var btn = document.getElementById('submitBtn');
+        document.getElementById('regForm').addEventListener('submit', function () {
+            btn.disabled = true;
+            btn.textContent = 'Please wait…';
+        });
+        window.addEventListener('pageshow', function () {
+            btn.disabled = false;
+            btn.textContent = 'Register';
+        });
+    </script>
+</body>
+</html>

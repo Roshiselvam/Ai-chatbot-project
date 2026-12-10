@@ -1,0 +1,15 @@
+.env
+venv/
+.venv/
+env/
+__pycache__/
+node_modules/
+build/
+dist/
+*.db
+*.sqlite3
+instance/
+uploads/
+models/
+*.exe
+*.zip

@@ -1,0 +1,3383 @@
+{
+  "b8f0f3169f364a9187d25631722eeb73": {
+    "created": "2025-08-16 13:34:08",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "0a75ba841fb84e14a7b66a714b79213d": {
+    "created": "2025-08-16 13:39:29",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "328adb09157246b3b46599c2ee000fac": {
+    "created": "2025-08-16 14:26:43",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "bca6ae8202fb496fb11224f4ebfc8855": {
+    "created": "2025-08-16 14:30:57",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "a97ebbb96d8a405f9752cc48231b2dcf": {
+    "created": "2025-08-16 14:31:14",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "1f9037a2706d4c36a5babdfba6dd7e6a": {
+    "created": "2025-08-16 14:53:45",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "6fcd14d06ae5482f85c44a059aebe937": {
+    "created": "2025-08-16 15:27:32",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "73cd4ee1f81b43fa94f88209abc4b48c": {
+    "created": "2025-08-16 15:27:47",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "98b2f48118544ac4a9c8af55f83b9758": {
+    "created": "2025-08-16 16:09:30",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "0f5ff28e6727423ca1ee1bd4ecc8497c": {
+    "created": "2025-08-16 17:12:36",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "5261acd760d24430b3a3de549b8f6f88": {
+    "created": "2025-08-16 17:12:49",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "326e189a446449f482a635d263f33c4e": {
+    "created": "2025-08-16 17:46:33",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "542a96dbdf52437ea4cdd8f31e0fd447": {
+    "created": "2025-08-16 18:04:02",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "c95f6692728f4c0f962f897952ad7396": {
+    "created": "2025-08-16 18:04:15",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "b4c936f1eb4a4584a8231bce41809bc3": {
+    "created": "2025-08-16 18:06:22",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "bc9b1a906fc4455abfeee399540c2286": {
+    "created": "2025-08-16 18:08:39",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "aa3d96d98d1d4ca4bf684d56cf29bdc4": {
+    "created": "2025-08-16 19:00:29",
+    "preferred_language": null,
+    "topics_count": {
+      "knowledge": 1
+    },
+    "emotion_history": []
+  },
+  "51592dc6500c4e2e939f6365761e4ec2": {
+    "created": "2025-08-16 19:22:30",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "34156486d50a44499ff91265c8a95989": {
+    "created": "2025-08-16 19:22:44",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "9f6254c298af41efba45cdcf2e2ea938": {
+    "created": "2025-08-16 19:30:24",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 6,
+      "news": 2,
+      "chat": 1
+    },
+    "emotion_history": [
+      {
+        "emotion": "sad",
+        "at": "2025-08-16 19:52:31"
+      },
+      {
+        "emotion": "sad",
+        "at": "2025-08-16 19:52:51"
+      },
+      {
+        "emotion": "love",
+        "at": "2025-08-16 19:53:27"
+      },
+      {
+        "emotion": "love",
+        "at": "2025-08-16 19:53:39"
+      }
+    ]
+  },
+  "d7912919528d4e28bee03393f1b656ba": {
+    "created": "2025-08-16 20:57:48",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "c6d21f2d1e664532a987ca3f0594943e": {
+    "created": "2025-08-16 20:58:03",
+    "preferred_language": null,
+    "topics_count": {
+      "chat": 2
+    },
+    "emotion_history": []
+  },
+  "908a8ad784a74d809ec910b9f80a2998": {
+    "created": "2025-08-16 21:32:01",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "27c4508d39864954aee6c048259aa805": {
+    "created": "2025-08-16 21:32:15",
+    "preferred_language": null,
+    "topics_count": {
+      "chat": 2
+    },
+    "emotion_history": []
+  },
+  "d5edae1d65e44e1795c43813b0971be9": {
+    "created": "2025-08-17 11:51:54",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "29a915db308143778c04ed4b568248c0": {
+    "created": "2025-08-17 11:52:10",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "eb55846b43084ea8bd192cf981effbb4": {
+    "created": "2025-08-17 12:11:28",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "bdf254c98d654593929daec37eb0bdb9": {
+    "created": "2025-08-17 12:11:42",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "79e5444128504288886b93baf9317a09": {
+    "created": "2025-08-17 12:24:50",
+    "preferred_language": null,
+    "topics_count": {
+      "chat": 2
+    },
+    "emotion_history": []
+  },
+  "7e8bdd3194a84d7693bc7be7c5d7cbd0": {
+    "created": "2025-08-17 13:07:19",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "73ea9256eb1d42ef98ec19d73d4e869e": {
+    "created": "2025-08-17 13:08:56",
+    "preferred_language": null,
+    "topics_count": {
+      "chat": 1
+    },
+    "emotion_history": []
+  },
+  "605eb3f8b1324a0b91afa1dfe78c6062": {
+    "created": "2025-08-17 13:23:13",
+    "preferred_language": "en",
+    "topics_count": {
+      "chat": 1
+    },
+    "emotion_history": []
+  },
+  "81e4bb905d6d4ebdbbd45c7a3f6ab12d": {
+    "created": "2025-08-17 18:09:33",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "3876c30b6c9940b9983c957637a8b7df": {
+    "created": "2025-08-17 18:09:50",
+    "preferred_language": null,
+    "topics_count": {
+      "chat": 1
+    },
+    "emotion_history": []
+  },
+  "5982a7db37114f51acf724092e586991": {
+    "created": "2025-08-17 18:19:30",
+    "preferred_language": null,
+    "topics_count": {
+      "chat": 2
+    },
+    "emotion_history": []
+  },
+  "96fb6e11196d44f69b440a27429ae7f9": {
+    "created": "2025-08-17 18:37:40",
+    "preferred_language": null,
+    "topics_count": {
+      "chat": 2
+    },
+    "emotion_history": []
+  },
+  "1e24112eaad046d0b1e7a5c04fa6d686": {
+    "created": "2025-08-17 18:42:32",
+    "preferred_language": null,
+    "topics_count": {
+      "chat": 1
+    },
+    "emotion_history": []
+  },
+  "4dc3623a9ad343d5b52b2357d6cfc8d9": {
+    "created": "2025-08-17 18:43:58",
+    "preferred_language": null,
+    "topics_count": {
+      "chat": 1
+    },
+    "emotion_history": []
+  },
+  "0e40f16355e24339a4a2e6748e668199": {
+    "created": "2025-08-17 18:58:40",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "0d29db99dacc4b698d7f593c3848e1fc": {
+    "created": "2025-08-17 18:58:44",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "6de6e56ab1f74415a856b4bed9205b6a": {
+    "created": "2025-08-17 19:04:52",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "94817331ad6d4fab800f46c6df44aebd": {
+    "created": "2025-08-17 19:05:08",
+    "preferred_language": null,
+    "topics_count": {
+      "chat": 1
+    },
+    "emotion_history": []
+  },
+  "a9a72f17ffb84f6bb5cacab35391213f": {
+    "created": "2025-08-17 20:31:24",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "4e1e5e26becf4f88b7818d1c9ce2458f": {
+    "created": "2025-08-17 20:31:38",
+    "preferred_language": "en",
+    "topics_count": {
+      "chat": 1
+    },
+    "emotion_history": []
+  },
+  "39d8b6504cb54e82b43eef0dc392a8ca": {
+    "created": "2025-08-17 20:53:48",
+    "preferred_language": null,
+    "topics_count": {
+      "chat": 1
+    },
+    "emotion_history": []
+  },
+  "680561e453ae47d8af79aee3458887bd": {
+    "created": "2025-08-17 21:01:27",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "36e4b7efb82f4498a50227ef85958259": {
+    "created": "2025-08-17 21:29:10",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "174656acf243410b890dbdd4979909c8": {
+    "created": "2025-08-17 21:29:32",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "466b98e027b74b48bb6eee988c56d796": {
+    "created": "2025-08-17 21:29:48",
+    "preferred_language": "en",
+    "topics_count": {
+      "chat": 1
+    },
+    "emotion_history": []
+  },
+  "228fe870f8e5432384190d12f5ad703a": {
+    "created": "2025-08-17 21:35:27",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "bb4c20952c3c47b281ddf55bc73fddf3": {
+    "created": "2025-08-17 21:47:53",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "5f1cb0b320334f5580b41d6e5ff44c80": {
+    "created": "2025-08-17 21:48:14",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "64426a722862490cb366bde564d39e42": {
+    "created": "2025-08-17 21:48:29",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "2a7218fc05be4c2a8aa2ace1bebe609d": {
+    "created": "2025-08-17 21:53:30",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "70ded8e6d28b45c4baaaec24bc9775cd": {
+    "created": "2025-08-18 10:18:29",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "e4349567bde14c3caf72a521a5ada5af": {
+    "created": "2025-08-18 10:40:30",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "023b3a4865d540edbf9ce8ee3ab7fb89": {
+    "created": "2025-08-18 10:42:17",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "d5573602f8aa4d90b7951ce7c899527c": {
+    "created": "2025-08-18 10:49:19",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "6c2d611f283147849938b986adb56a0e": {
+    "created": "2025-08-18 10:51:55",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "53496b422e4f48ba884fb0e43398d939": {
+    "created": "2025-08-18 16:56:23",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "093afd08515e4ffe93f0ec2b3f233081": {
+    "created": "2025-08-18 16:56:39",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "7f122b94eabc4b3195c10117a1272ea7": {
+    "created": "2025-08-18 16:56:51",
+    "preferred_language": null,
+    "topics_count": {
+      "knowledge": 1
+    },
+    "emotion_history": []
+  },
+  "4a2eb7f7ee9c4da6b090fa6a161eba0e": {
+    "created": "2025-08-18 16:58:29",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 3
+    },
+    "emotion_history": [
+      {
+        "emotion": "sad",
+        "at": "2025-08-18 17:22:19"
+      }
+    ]
+  },
+  "7ac83139f09f409fa46fa7f0aaa54c12": {
+    "created": "2025-08-18 17:30:27",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "b40c9ba32c3744158355b3f5d9a6a37e": {
+    "created": "2025-08-18 17:31:13",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "76065772e472464198ca4715642767df": {
+    "created": "2025-08-18 17:47:55",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "65a25c2e3ae94a16bbef9b69e9874a79": {
+    "created": "2025-08-18 17:53:48",
+    "preferred_language": null,
+    "topics_count": {
+      "knowledge": 1
+    },
+    "emotion_history": []
+  },
+  "52af6e5d9f89435e9e7d8095c34ce096": {
+    "created": "2025-08-18 18:00:46",
+    "preferred_language": null,
+    "topics_count": {
+      "knowledge": 1
+    },
+    "emotion_history": []
+  },
+  "448c3c025f4e4cdf8a00703eb9b30cad": {
+    "created": "2025-08-18 18:05:48",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "1d621bdc35864a7e99a36c58e8c39f95": {
+    "created": "2025-08-18 18:14:21",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "2f277ba2274b41fab2bab861e59af017": {
+    "created": "2025-08-18 18:15:53",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "45d0a25ecd704bc2858c6690751ba63d": {
+    "created": "2025-08-18 18:51:01",
+    "preferred_language": null,
+    "topics_count": {
+      "knowledge": 2
+    },
+    "emotion_history": []
+  },
+  "1af86db68fd9438da6f39be032c04042": {
+    "created": "2025-08-18 18:57:25",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "beccf5c6ed3d4bc1bdd45110fd38d7d9": {
+    "created": "2025-08-18 18:58:21",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 2
+    },
+    "emotion_history": []
+  },
+  "9a6199d99e984a1c884dba696aef0d6e": {
+    "created": "2025-08-18 19:13:57",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "27aa5c625e05441c89cd72f3c76c86dd": {
+    "created": "2025-08-18 19:15:05",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "4672f1d527cb4cfabdad7f774afb7435": {
+    "created": "2025-08-18 19:18:24",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 1
+    },
+    "emotion_history": []
+  },
+  "baba68f7d0184efbba8aa73c4c6af1f3": {
+    "created": "2025-08-18 19:19:18",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 1
+    },
+    "emotion_history": []
+  },
+  "a99818696c6e4af8aa66257530604a05": {
+    "created": "2025-08-18 19:22:49",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "7b5681a83cf845868634aaf6f6e3e39c": {
+    "created": "2025-08-18 19:24:57",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "86563b6200bf442b88ac7cf788471442": {
+    "created": "2025-08-18 19:32:45",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "acc456ada05948c4a742a32724f62482": {
+    "created": "2025-08-18 19:57:34",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "bd55cfd0c0104869bbfc69dc7421a54c": {
+    "created": "2025-08-18 19:57:53",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "2715802b4cfe408ca6e5eaca2e231761": {
+    "created": "2025-08-18 19:58:45",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 4
+    },
+    "emotion_history": []
+  },
+  "c6f684cac6ff4188ac6757f6b1cf0a03": {
+    "created": "2025-08-19 08:08:59",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "f38e182c59214f5ea06a35f5e771e342": {
+    "created": "2025-08-19 08:09:20",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": [
+      {
+        "emotion": "sad",
+        "at": "2025-08-19 08:09:39"
+      }
+    ]
+  },
+  "2dfcc6a3e030422099b280643af99276": {
+    "created": "2025-08-19 08:13:28",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "cf8ff87c18744e3383e5fa6b1b8b5167": {
+    "created": "2025-08-19 08:14:33",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "f88bffc6029b4b46a85cc593bc58133c": {
+    "created": "2025-08-19 10:04:28",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "f9197f2e44bd41edbd22f1f6772b7b60": {
+    "created": "2025-08-19 10:04:50",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 5
+    },
+    "emotion_history": [
+      {
+        "emotion": "sad",
+        "at": "2025-08-19 10:06:29"
+      }
+    ]
+  },
+  "eccd153c771f4ae991788832eb102fb3": {
+    "created": "2025-08-19 10:44:48",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "7f3f0148ec5f4d6da36ac24bac7b3b3f": {
+    "created": "2025-08-19 10:45:05",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "360b991afa284fd9988b810b6347768d": {
+    "created": "2025-08-19 10:55:00",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "e6ac8e0bc84b4d48b52d4ecbebfd19b3": {
+    "created": "2025-08-19 10:58:21",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "61e134460ae64d209c677b282d44c033": {
+    "created": "2025-08-19 11:41:53",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "6c161530e4b241459949a69ab1b3ff9c": {
+    "created": "2025-08-19 11:42:08",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "2b524291f573485d93a59ccd949a7443": {
+    "created": "2025-08-19 11:47:01",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "cbce4f8b9b7b4a8d836207625fd69906": {
+    "created": "2025-08-19 11:47:18",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "dc812b7cf5274a47b8ff64b59f69b35f": {
+    "created": "2025-08-19 14:28:16",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "37340ea5fb514d119161cedc14925fd3": {
+    "created": "2025-08-19 14:28:32",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "e2370f1b78404dbd865645f430a1a629": {
+    "created": "2025-08-19 14:45:28",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "5d229f07842a4c48a910c352b03b0601": {
+    "created": "2025-08-19 14:50:46",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "18bf3181fc254294bce0adc022dcf4e8": {
+    "created": "2025-08-19 14:51:01",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "e66494a1ad854cec8f33d4779a973ae9": {
+    "created": "2025-08-19 15:04:42",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "37ab90ae9e3f4666bcf0925d113ca01d": {
+    "created": "2025-08-19 15:09:07",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "e4f08f4049ab4e56b98c952bc683ff0a": {
+    "created": "2025-08-19 15:09:22",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "70affec395d34c11a169615e44232344": {
+    "created": "2025-08-19 15:34:20",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "fe931b394e8047bdb8d91312ac308e0b": {
+    "created": "2025-08-19 16:32:12",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "8178e4218d5f4e28bffbcaa0c5d4e105": {
+    "created": "2025-08-19 16:33:27",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "d09da725b37c4b0a9b9abea45028091d": {
+    "created": "2025-08-19 16:37:09",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 1
+    },
+    "emotion_history": []
+  },
+  "29d1dc84d2024228993a2de20f80a5be": {
+    "created": "2025-08-19 19:38:17",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "7001df935c05415bb4d4add93e3b4a55": {
+    "created": "2025-08-19 19:43:14",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "650fa65b8e2a4063b72889380a4818f3": {
+    "created": "2025-08-19 21:42:13",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "66f384d02a5d4292b78713fda911aaff": {
+    "created": "2025-08-19 21:42:28",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "db8021e3fbd846cdbf97b98b4e78fa7f": {
+    "created": "2025-08-20 10:54:34",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "9dda2f7ab1a9474ca174f40362fb01df": {
+    "created": "2025-08-20 10:54:49",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": [
+      {
+        "emotion": "love",
+        "at": "2025-08-20 14:01:38"
+      },
+      {
+        "emotion": "sad",
+        "at": "2025-08-20 14:01:50"
+      }
+    ]
+  },
+  "17fac323a09947cea8c87e1c42dee9eb": {
+    "created": "2025-08-20 15:25:03",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "aada2ef966cc42b4900e173f09941219": {
+    "created": "2025-08-20 15:25:29",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "786d8bd185ec47f79358677c2ecb3cdd": {
+    "created": "2025-08-20 16:30:38",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "c47ab255c08e4965ada5d30b9fd56364": {
+    "created": "2025-08-20 16:30:53",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 1
+    },
+    "emotion_history": []
+  },
+  "0a0b64b1bea644e7ad557eb9f9dacacc": {
+    "created": "2025-08-20 17:22:23",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "257f6896b1514d77a36b853759cec844": {
+    "created": "2025-08-20 17:27:56",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 2
+    },
+    "emotion_history": []
+  },
+  "cf2debed29814265aafce2c182fe023a": {
+    "created": "2025-08-20 18:15:37",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "af952891f88c4040baec32992a25657d": {
+    "created": "2025-08-20 18:15:49",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 4
+    },
+    "emotion_history": []
+  },
+  "27404550a16e4a7995658ef9c8311273": {
+    "created": "2025-08-20 18:34:53",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "f0b151a3bc0c4da6af4a409b319605c6": {
+    "created": "2025-08-20 20:40:57",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "4b472399d7b54ee3baa7d5844d311e00": {
+    "created": "2025-08-20 20:41:12",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "6fd05e2353fc4986842c3deef0b192c3": {
+    "created": "2025-08-20 22:24:15",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "fa63bc61622d47459d41711cf5acccd3": {
+    "created": "2025-08-20 22:24:29",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "5ec49ca6373f49299b9b910659f7466f": {
+    "created": "2025-08-20 22:27:42",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "f9d270df87854cf285f0556f2f92879b": {
+    "created": "2025-08-21 10:41:50",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "5da66ab8d15442e58b5d882afba4d97d": {
+    "created": "2025-08-21 10:42:02",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "6a71abd232314ccdaca4ccf4cb8ef7c5": {
+    "created": "2025-08-21 10:56:09",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "1d8109efa7cd42488e72faba4b364af7": {
+    "created": "2025-08-21 10:58:26",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "1f3552bfa77a4ed8806e5a2283aef9be": {
+    "created": "2025-08-21 11:00:14",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "29dc09f885774e71ae82f8389d10866d": {
+    "created": "2025-08-21 11:27:59",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "50fbe31546344d2aa0035aa4d318dd82": {
+    "created": "2025-08-21 11:28:56",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "9a830df766704c12865d98ffca8cd317": {
+    "created": "2025-08-21 11:29:10",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "4380b192c8634c2b9728f7d67536fac7": {
+    "created": "2025-08-21 11:31:33",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "3945183875f04d3aae4115e6b3117bb5": {
+    "created": "2025-08-21 11:39:06",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "6febac1bfb8a4845956110ea6d744260": {
+    "created": "2025-08-21 12:13:00",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "a6cecefe849f4b75a23c3b1dbade13e2": {
+    "created": "2025-08-21 12:16:23",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "39f8dae8d7e549829513ece76652105c": {
+    "created": "2025-08-21 12:24:06",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 3
+    },
+    "emotion_history": []
+  },
+  "88305fa5a7ed4917b9f5d2b4ea634fea": {
+    "created": "2025-08-21 12:37:26",
+    "preferred_language": "en",
+    "topics_count": {
+      "news": 2
+    },
+    "emotion_history": []
+  },
+  "eb8123e45ac14d9a9d898879809222e0": {
+    "created": "2025-08-21 12:56:46",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "6c8cfdd74b6c453fabc586db599d74a6": {
+    "created": "2025-08-21 14:02:28",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "0c048167367f42bfa6b925e415fdd7ec": {
+    "created": "2025-08-21 15:27:49",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "3cff035c0d9f43d486029b3eeb4f3de9": {
+    "created": "2025-08-21 15:32:25",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "f5ee8ecccb284c6a9b7a19b04a94246f": {
+    "created": "2025-08-21 15:34:42",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "51381007e9ce4966a0ecb5ab4bf78d7d": {
+    "created": "2025-08-21 15:37:25",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "42b5b88b9a314b00b64d769886277f45": {
+    "created": "2025-08-21 15:42:29",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "d65b7a0f8b8a409083948f0b080843b0": {
+    "created": "2025-08-21 15:50:13",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "f90351bbd82841949ef83fc697ade8f5": {
+    "created": "2025-08-21 15:51:24",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "51d9f571f11b49fe972d7bf644bb22a0": {
+    "created": "2025-08-21 15:51:40",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "c0318aab8db44a3ab8d3c10183f7f860": {
+    "created": "2025-08-21 15:53:22",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "674f70df9292428d979f61466cdb340b": {
+    "created": "2025-08-21 16:01:38",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "f086839be49e4b3aac5dc4be04ce761b": {
+    "created": "2025-08-21 16:01:53",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "142e31a9cd2e4bbbb952d38cf48ebf8c": {
+    "created": "2025-08-21 16:04:32",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "70f0e8b860284f1f889adc77cdaaaeca": {
+    "created": "2025-08-21 16:41:41",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "075760ee345a429b947da56c34df928e": {
+    "created": "2025-08-21 16:41:54",
+    "preferred_language": null,
+    "topics_count": {
+      "knowledge": 1,
+      "programming": 1
+    },
+    "emotion_history": []
+  },
+  "1c43b7d484a04573a1eb2bac19e37951": {
+    "created": "2025-08-21 16:49:47",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "402d04d89d984325ab194cda4ef80f26": {
+    "created": "2025-08-22 11:11:00",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "5a304e1e01324c51ba542def8014515c": {
+    "created": "2025-08-22 11:11:16",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "5b14215fa9504746b0785b8094d82c05": {
+    "created": "2025-08-22 11:14:09",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "bfa3e3d55de14143bef369638c87867e": {
+    "created": "2025-08-22 11:19:24",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "87c89920b6454be48ee2da63de8c9c06": {
+    "created": "2025-08-22 11:20:18",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "6d0b650f103a41f680b86780e2a2473b": {
+    "created": "2025-08-22 11:22:37",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "d202c8e910c94a11adc0ed8e30ef61f6": {
+    "created": "2025-08-22 11:25:14",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "4b83767b8a0a4092a88c23940751c87f": {
+    "created": "2025-08-22 12:57:37",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 1
+    },
+    "emotion_history": []
+  },
+  "88591a268a5e4371a0192582c5c7e86e": {
+    "created": "2025-08-22 13:00:11",
+    "preferred_language": "en",
+    "topics_count": {
+      "programming": 3
+    },
+    "emotion_history": []
+  },
+  "963506cbc30c4a06b748cf8cdeeba6e5": {
+    "created": "2025-08-22 19:29:04",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "5d548b9c28bf400c87f247a0960ccd28": {
+    "created": "2025-08-22 19:29:23",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 1
+    },
+    "emotion_history": []
+  },
+  "55bc2e5e77044017a751bd0d887f70c0": {
+    "created": "2025-08-22 19:51:50",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "bbbf46cdf97b47a1b538b298f0b5e7ac": {
+    "created": "2025-08-22 19:54:10",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "4a5850a0e3f74d02b40eae5e17f8e174": {
+    "created": "2025-08-22 19:56:36",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "e2ada193e22148abaae9313b2f75e083": {
+    "created": "2025-08-22 20:02:33",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "7a16df85f2484955a53d95b3cf4bcaff": {
+    "created": "2025-08-22 21:44:28",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "8a928fd16a8e45bf9c2d093dad884781": {
+    "created": "2025-08-22 21:44:53",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "7046b0348b064646afa6afea772d9fdc": {
+    "created": "2025-08-22 21:45:08",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 1
+    },
+    "emotion_history": []
+  },
+  "df5945f70972472d8b10ceed9b8e8363": {
+    "created": "2025-08-22 21:47:03",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 1
+    },
+    "emotion_history": []
+  },
+  "bc593ce461294ce0a3090c7e307be193": {
+    "created": "2025-08-22 21:52:42",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "f182af0a6ce345da9e2c065172a63b86": {
+    "created": "2025-08-22 21:57:36",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 1
+    },
+    "emotion_history": []
+  },
+  "fc0ed71bbb8342019e32aec783da690c": {
+    "created": "2025-08-22 22:16:22",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 1
+    },
+    "emotion_history": []
+  },
+  "f7de22941c874cc8aad9497d32039334": {
+    "created": "2025-08-22 22:39:11",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "6f3fe2a2f61d431089bc2940cab46028": {
+    "created": "2025-08-23 11:32:06",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "211840f4f8754a35a5141815e38e41c1": {
+    "created": "2025-08-23 11:32:21",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "fd5ebf4bf5074e8181e49ecfb0136539": {
+    "created": "2025-08-23 11:43:12",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 1
+    },
+    "emotion_history": []
+  },
+  "a9b0092f0937479d92b6c2b91a271d3e": {
+    "created": "2025-08-23 11:46:51",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "b35512ff782e45cb95c37d0b07a8eca5": {
+    "created": "2025-08-23 11:59:03",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "23f6bcadb9d24d7f83c46071d0679c89": {
+    "created": "2025-08-23 12:02:59",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "f11ef5a61923494eaed61a01a71e1b8f": {
+    "created": "2025-08-23 12:10:37",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "74be0b1bd564466b97b51c64b035d952": {
+    "created": "2025-08-23 12:12:01",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "bd6cc8a0172f441bb0cbc68ebe5dca02": {
+    "created": "2025-08-23 12:12:20",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "4928673f7fdd4dca93094774a3479fe1": {
+    "created": "2025-08-23 12:15:02",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "a67fd47ddbc240698c1a0646b99dff72": {
+    "created": "2025-08-23 12:31:42",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "75097de6be304b1ca1522591a1c4149e": {
+    "created": "2025-08-23 12:34:53",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "5f125cfc91624294ab76de5411e7688f": {
+    "created": "2025-08-23 12:38:47",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "95600b5a2fc94009832d54f513d5fffb": {
+    "created": "2025-08-23 12:40:25",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "b3761316c0424b8dbcad0a79677530e5": {
+    "created": "2025-08-23 12:42:09",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "41b57cd5dfcf4270ade552c3a846dc60": {
+    "created": "2025-08-23 12:45:40",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "19aa92cb420947808aed8548340c9908": {
+    "created": "2025-08-23 12:48:12",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "984ff18062b9431fb6e4c06fa4751630": {
+    "created": "2025-08-23 12:48:28",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "be43f78122044d8685eeb67954040a03": {
+    "created": "2025-08-23 13:59:32",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "5b3eead6d6334c76b3f1f649b5275596": {
+    "created": "2025-08-23 13:59:48",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "4f91d23e6f6643419ab6ed54d3d66c59": {
+    "created": "2025-08-23 14:01:42",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "bfac44f74ed542a6b0d68625847d7f72": {
+    "created": "2025-08-23 15:20:30",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "09cf27bdbb5f4576b98ea9969ce311fe": {
+    "created": "2025-08-23 15:20:42",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "6f54fac687cb4fa4979d48751b656cc4": {
+    "created": "2025-08-23 15:24:20",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "53254ab6376a4fe5a71cee5ece0aee80": {
+    "created": "2025-08-23 15:24:35",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "e76c4ca4b89d4fc4b7a1fc33756f17a2": {
+    "created": "2025-08-23 15:37:52",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "5dd5784409d64959a8a203ed347b9b33": {
+    "created": "2025-08-23 15:38:08",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 4
+    },
+    "emotion_history": []
+  },
+  "051189d9f4ca438bac37046b55111b93": {
+    "created": "2025-08-23 16:41:30",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "01b26e731fbf40e2a61d9e190571578d": {
+    "created": "2025-08-23 16:50:34",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "8144e52cc60245b582a51c223bfd6440": {
+    "created": "2025-08-23 19:52:05",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "9a36965ecdd9426d8f126c6462614e10": {
+    "created": "2025-08-23 19:52:21",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "5537b4e2c35a41c88b02b45f1c999a1f": {
+    "created": "2025-08-23 21:40:07",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "c8acd951a7e8432fb37d62e9f4581824": {
+    "created": "2025-08-23 21:40:32",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "4c2f1c7658b643479ab060df0c7acb71": {
+    "created": "2025-08-23 21:42:01",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "f8739cf5a0464e13a0eaec3376620469": {
+    "created": "2025-08-23 21:43:11",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "5670b37f04354ccfa217b0a941eba486": {
+    "created": "2025-08-23 21:44:06",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "5669fd59efbe48599f86107c9bb493c0": {
+    "created": "2025-08-23 21:57:56",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "bd293c4274d1424ca413fb99a1bf3766": {
+    "created": "2025-08-23 21:59:40",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "e7d65aa4c3e14609933af1d3e07448fb": {
+    "created": "2025-08-23 22:00:05",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "82392582760b4688bfdba65dc06cc1c0": {
+    "created": "2025-08-23 22:36:14",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "70bc5e98910545bbb20950beb474de19": {
+    "created": "2025-08-23 22:36:31",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "e3d8c38eb00443f08b917ee81a5d9701": {
+    "created": "2025-08-24 20:03:58",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "ea356fbdd6e24ac8966fe8af83bbe654": {
+    "created": "2025-08-24 20:04:12",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 2
+    },
+    "emotion_history": []
+  },
+  "e1a928bf83954bc68b0179845f902ed4": {
+    "created": "2025-08-24 20:33:57",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "3474a0b810ba48df9406118708e04878": {
+    "created": "2025-08-24 20:56:11",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 1
+    },
+    "emotion_history": []
+  },
+  "072f6d8efa2e4f48872c562cddf28b60": {
+    "created": "2025-08-24 21:03:42",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 1
+    },
+    "emotion_history": []
+  },
+  "29ad2e6e30714711b8a233f81f22c319": {
+    "created": "2025-08-24 21:15:43",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "4de8af56245a4b0c9c703b70d4872367": {
+    "created": "2025-08-24 22:26:56",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "1fbc802a90064aac8e0c34a08626ce9d": {
+    "created": "2025-08-24 22:27:17",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "28a4e8a5b5ca4073830d201c56778279": {
+    "created": "2025-08-24 22:32:31",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 1
+    },
+    "emotion_history": []
+  },
+  "5e020374f4b04b6fb452979557474744": {
+    "created": "2025-08-25 10:56:19",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "50155f22a56348798c0fe58abaf15fdf": {
+    "created": "2025-08-25 10:56:37",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "0468ca8f93c04cd2bcf16d8d8968135a": {
+    "created": "2025-08-25 14:59:12",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 2
+    },
+    "emotion_history": []
+  },
+  "716ad55c0356489a84aacfa08270457d": {
+    "created": "2025-08-25 15:45:32",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "2f47d88db9244ab09450680c6bbe4c2d": {
+    "created": "2025-08-25 15:48:10",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "177792b6307b499d8d37e3cb0548ebe6": {
+    "created": "2025-08-25 15:49:27",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 1
+    },
+    "emotion_history": []
+  },
+  "0ce75f51f9124599859c8184e4ed0911": {
+    "created": "2025-08-25 15:52:24",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "2fea6876b8a54e01a1cb1ceb049efd12": {
+    "created": "2025-08-25 15:57:22",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "ed47e2a19fc14182b1820fa309f86e88": {
+    "created": "2025-08-25 16:00:04",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "999075b191d74ce7a2cecaba590110a4": {
+    "created": "2025-08-25 16:00:24",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "3e6d785d81df406ca15d315e3d6d0526": {
+    "created": "2025-08-25 16:03:36",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "c8018b8042a44c1084be20ba8ac34517": {
+    "created": "2025-08-25 16:52:42",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "ebef009f231246fea5e1e13a7caf5a69": {
+    "created": "2025-08-25 16:52:56",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "12fabb1de4764636bf76e924fb9a5073": {
+    "created": "2025-08-25 17:01:29",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 3
+    },
+    "emotion_history": []
+  },
+  "d39e96eeb046405980ce3dc5ea0b4568": {
+    "created": "2025-08-25 17:04:57",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 1
+    },
+    "emotion_history": []
+  },
+  "8312dd4a11974742906612904ddcdf01": {
+    "created": "2025-08-25 17:12:26",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "e66e82a03468467da3667da80c1f9008": {
+    "created": "2025-08-25 17:15:41",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 3
+    },
+    "emotion_history": []
+  },
+  "8e1d6c5a809141e2a9f926d099123e35": {
+    "created": "2025-08-25 20:08:28",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "59921a952235449993ca8e91b8e358a4": {
+    "created": "2025-08-25 20:29:41",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "4c4fdf589800491ead06eb13d779eb71": {
+    "created": "2025-08-25 20:29:57",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "8c1dc1d520004768bff3db22fdc10025": {
+    "created": "2025-08-25 21:24:04",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "9c5be1cf35b64cf0a532433bcbee3cd3": {
+    "created": "2025-08-25 21:24:19",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "35377071e5c34198aa3fb1b66495d0f9": {
+    "created": "2025-08-25 21:37:58",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "ead104ddf04d4acaab92eb5a422e27e9": {
+    "created": "2025-08-25 21:39:36",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "d32bf4f10f344587aaa14323a1bdc46f": {
+    "created": "2025-08-25 22:02:18",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "12964e64c63144dda2f1de7c075b04e9": {
+    "created": "2025-08-25 22:27:07",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "3fd49b78e9814b6689454d264d8f3e6e": {
+    "created": "2025-08-26 09:59:46",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "dbc209979a254654ad336edd3199460b": {
+    "created": "2025-08-26 10:00:04",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 1,
+      "news": 1
+    },
+    "emotion_history": []
+  },
+  "3d66a51c61ff42308cb60fcf90665ba4": {
+    "created": "2025-08-26 10:49:06",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "afa1771aa38b4ae99aa3cc927b6a0787": {
+    "created": "2025-08-26 10:50:13",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "c8bee5235df94d40bc377c1162e9e2a4": {
+    "created": "2025-08-26 12:04:06",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "e3edd5f387144c99b93c6e2b11ae276c": {
+    "created": "2025-08-26 12:47:44",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "85b762c898ec472cb4e8095461e77fd1": {
+    "created": "2025-08-26 12:48:03",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "7d62e636bb4a403ebb5f31e6d727cc22": {
+    "created": "2025-08-26 12:49:00",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "bc0d198a2eea4ca29d475199fef8891f": {
+    "created": "2025-08-26 12:51:43",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "e8c1d595818c42738a6578c31bbccdd2": {
+    "created": "2025-08-26 12:52:01",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "e218fd6c806540e79780217ed60f18e0": {
+    "created": "2025-08-26 12:54:29",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "f784b158e9a640879a17aecf64309f35": {
+    "created": "2025-08-26 12:54:54",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "3accdd7b337a47dbbbc49191d79e88eb": {
+    "created": "2025-08-26 12:58:43",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "197d0ae4338c437bb178aebfaf4c358f": {
+    "created": "2025-08-26 12:59:07",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "ee10d16b91e9491ca8d0ddbb743e7040": {
+    "created": "2025-08-26 14:19:19",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "ded5820cd2334a9d9575ef472c7076c5": {
+    "created": "2025-08-26 14:19:33",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "7067e10fd1ed4c80b97f7109ced35fb5": {
+    "created": "2025-08-26 15:13:23",
+    "preferred_language": "en",
+    "topics_count": {
+      "news": 1
+    },
+    "emotion_history": []
+  },
+  "2fbb44567b114a93bec9c25f25fc5c22": {
+    "created": "2025-08-26 15:35:33",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "4790a5d79dc048b1acc05c77603c6d71": {
+    "created": "2025-08-26 15:36:24",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "a2210b9d348c4f5e8eda3363397e9767": {
+    "created": "2025-08-26 15:37:21",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "793de8c9ad2b44c3b1ca33dc0a0492ff": {
+    "created": "2025-08-26 15:37:46",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "b165c66c286b4bf4bd1840ac9b9420d6": {
+    "created": "2025-08-26 15:39:30",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "2b1817f906a64ce18dfcb05af6c90c9b": {
+    "created": "2025-08-26 15:39:45",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": [
+      {
+        "emotion": "sad",
+        "at": "2025-08-26 15:40:45"
+      }
+    ]
+  },
+  "dcfd8ba804d147528a429f39b8e822bf": {
+    "created": "2025-08-26 19:59:05",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "f834149e65bb4b1ab6805745f149d366": {
+    "created": "2025-08-26 19:59:17",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "8732bf3dfcc84c18900b0bd9857b10d8": {
+    "created": "2025-08-26 20:15:40",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "c5b4ba01604747f09e2bc9726c114b9a": {
+    "created": "2025-08-26 20:16:36",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "daef337692fa43c1a64501e7c74391a1": {
+    "created": "2025-08-26 20:48:59",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "f1e5e67f6fa64340ae6c70974ac0e92f": {
+    "created": "2025-08-26 20:53:05",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "ae603c6787c7450f94d3d4b959724b8c": {
+    "created": "2025-08-26 21:55:55",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "8db6f84782e44ed89e70e475ae88a202": {
+    "created": "2025-08-26 21:56:14",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "c7bed0a4dae749908c458ae89ebb79b8": {
+    "created": "2025-08-27 17:42:06",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "67ccc5b274db48bdb0678dee063a042d": {
+    "created": "2025-08-27 17:42:19",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "e722e2f71ca743b0ba830cb8f64106d3": {
+    "created": "2025-08-27 17:52:39",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 2
+    },
+    "emotion_history": []
+  },
+  "66fd76bc03354d06bab797749a7515b5": {
+    "created": "2025-08-27 18:10:28",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "c47f3dd73ab54b169c5550ad1e6d27c9": {
+    "created": "2025-08-27 18:13:09",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "0cc7345cf94349cd81274f5a69272bf3": {
+    "created": "2025-08-27 18:20:25",
+    "preferred_language": "en",
+    "topics_count": {
+      "news": 1
+    },
+    "emotion_history": []
+  },
+  "29e20e8911ef4cc58ec0fc2e373a558e": {
+    "created": "2025-08-27 20:01:08",
+    "preferred_language": "en",
+    "topics_count": {
+      "news": 3
+    },
+    "emotion_history": []
+  },
+  "d368ebad0e6d4342af2785c6d95cd11b": {
+    "created": "2025-08-27 20:32:56",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "54fb13959f374025bb6b43903d310806": {
+    "created": "2025-08-27 20:53:09",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "eb42ce0dc22341098833ded589bd0992": {
+    "created": "2025-08-28 13:59:04",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "a1ab5845ef254d548a66c95b9ddee7f1": {
+    "created": "2025-08-28 13:59:24",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "1e1e841d1a18493d9c3448497f84d815": {
+    "created": "2025-08-28 14:53:15",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "47ab06eb0b1b4a42996d25a7e7a54f27": {
+    "created": "2025-08-28 15:07:47",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "7d4fa417cf3342ef9aad09f5d5e0da25": {
+    "created": "2025-08-28 15:10:10",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "426c06466052465ba41fc2c02c8366b0": {
+    "created": "2025-08-28 15:45:21",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "24ff33381a4b48939a7c275113b305b2": {
+    "created": "2025-08-28 17:10:09",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "620e569568854f7899ddd4ec4944fcf3": {
+    "created": "2025-08-28 18:50:25",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "13f185b0c50c4e25a2013489977497b9": {
+    "created": "2025-08-28 18:50:38",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "db4f5d63167e45b484fb0351fbc82039": {
+    "created": "2025-08-28 19:01:51",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "4756cce07ae44c0091f54ae35aa3d739": {
+    "created": "2025-08-28 19:02:06",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "23604e8afef446cdb7c5fed7867f310e": {
+    "created": "2025-08-28 19:28:12",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "f1e4a30ca06e48008ca652b71e2fb0ca": {
+    "created": "2025-08-28 19:35:24",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "d5b1351d21724fb49eff076803961b51": {
+    "created": "2025-08-28 19:38:44",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "d3c93f27997d4032bc6ea9525738211b": {
+    "created": "2025-08-28 19:45:16",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "0db67f9448294a4286e6ef8bc5dc82f1": {
+    "created": "2025-08-28 19:52:14",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "d809e6f3bdd44bd5ad0dfc0070f1f91e": {
+    "created": "2025-08-28 20:00:31",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "4104b47d9c5142ddba1b80becde836a4": {
+    "created": "2025-08-28 20:01:31",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "df67789c4e0b450ca1992fede3554dc1": {
+    "created": "2025-08-28 20:01:49",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "809e8046bcbf41eda9c3182e793740cd": {
+    "created": "2025-08-28 20:03:35",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "ad7596c5e4db49cca033a103a80deba0": {
+    "created": "2025-08-28 20:26:43",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "ac6aa77855f841ccb1caadb724f09419": {
+    "created": "2025-08-28 20:27:01",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "8c0793d0a60f4cf3bfa03f8968fa2c0e": {
+    "created": "2025-08-28 20:29:31",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "c42d6041a979442a95ce2265e6458835": {
+    "created": "2025-08-28 20:30:45",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "9d3419472c0c4bd5b2d466fa32130ba5": {
+    "created": "2025-08-28 20:48:35",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "8c15afe05b05486f8dfb1fd00aaf8214": {
+    "created": "2025-08-28 20:48:55",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "8ede2cd880e24fc19284230f8bf0f533": {
+    "created": "2025-08-29 11:01:59",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "175c0510f83d4e2c973ad515e8358e93": {
+    "created": "2025-08-29 11:02:20",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "547faf2e57584562ac21a27aadf91c17": {
+    "created": "2025-08-29 15:35:33",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "84f213e3891541b5b18ee5321a3ce850": {
+    "created": "2025-08-29 15:35:50",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "0625486ac9b644eba4619abaf074e028": {
+    "created": "2025-09-01 11:16:42",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "4a5cba23d23d450ca765f12a7ee155fe": {
+    "created": "2025-09-01 11:16:58",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "e2ce2359369b487f9e2c7121d429ddc5": {
+    "created": "2025-09-01 11:38:08",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "571df02a02084432b182f3341b06542b": {
+    "created": "2025-09-01 12:13:55",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "ba84cb0bbdd342d8bdab0229f47c459d": {
+    "created": "2025-09-01 12:50:27",
+    "preferred_language": "en",
+    "topics_count": {
+      "news": 2
+    },
+    "emotion_history": []
+  },
+  "bd36863ba94d446f83ba2f1e35eebb3d": {
+    "created": "2025-09-01 15:18:04",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "a01b2cfa5bde48e18cb0a0e5ad57b44c": {
+    "created": "2025-09-01 15:18:20",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "4dbeca97c82e40a99818e8c46f90b9a0": {
+    "created": "2025-09-01 15:29:03",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "615a785b662d44699ae1a3c2fcbbaa6b": {
+    "created": "2025-09-01 15:29:19",
+    "preferred_language": "en",
+    "topics_count": {
+      "news": 1
+    },
+    "emotion_history": []
+  },
+  "aa3f05156c5644788b03ac415e89f460": {
+    "created": "2025-09-01 18:58:35",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "f766cc986a374d528c1d088a438dd469": {
+    "created": "2025-09-01 18:58:51",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "dc28fd86d22642d295de3d0d90c047d5": {
+    "created": "2025-09-01 20:07:50",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "b8582726ad2647adb8f4a53dbc73eeff": {
+    "created": "2025-09-01 20:38:17",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "a3b5d12d66294d6cb4b4d6518e6b13f4": {
+    "created": "2025-09-01 20:50:30",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "f5727ea78de04d179c93f4d79f33fc34": {
+    "created": "2025-09-01 20:50:47",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 2
+    },
+    "emotion_history": []
+  },
+  "cabda8155c61429c83842fe1b0a4751b": {
+    "created": "2025-09-01 21:07:19",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "c121bbf76e9a47df8ad621d2fe507a6f": {
+    "created": "2025-09-02 20:00:29",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "8e7f4af23b3b4b608dc7ae3cc2a9d96d": {
+    "created": "2025-09-02 20:00:47",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "dc9a439be1364a39a613a181e86c3f82": {
+    "created": "2025-09-03 12:07:31",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "c2d74192261548e1a25e6d3c01de021a": {
+    "created": "2025-09-03 12:07:45",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "af7c68ea9c33474d8b9df1d463cfae92": {
+    "created": "2025-09-04 15:18:15",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "07877a67ca134de58538c1ac1cf49225": {
+    "created": "2025-09-04 15:18:40",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "09ba94dcb8524572b6d924f4b909874a": {
+    "created": "2025-09-04 15:32:29",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "6e2c473794ee4af89a02dad1c75c628c": {
+    "created": "2025-09-04 15:32:48",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "2981b1c30af84d0dabfd4223346c7bbf": {
+    "created": "2025-09-05 17:13:28",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "15b10a7f4a1246c58b6d8efc4ac646e7": {
+    "created": "2025-09-05 17:13:43",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "a6f6d820863e44f08384a7aa90310f0f": {
+    "created": "2025-09-08 10:23:44",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "bcd73451391b4356ae24e1a5589f94f0": {
+    "created": "2025-09-08 10:23:58",
+    "preferred_language": "en",
+    "topics_count": {
+      "news": 3
+    },
+    "emotion_history": []
+  },
+  "67a987860be24aeab7727dae821246a4": {
+    "created": "2025-09-08 10:41:53",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "69de4a56d08f493597e5f6369a7ba6e3": {
+    "created": "2025-09-08 10:57:39",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "0cd357b7a4954a4fa5781b37be285269": {
+    "created": "2025-09-08 10:59:15",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "325ff4a505f541aeb360b5499bdff154": {
+    "created": "2025-09-08 11:41:03",
+    "preferred_language": null,
+    "topics_count": {
+      "news": 1
+    },
+    "emotion_history": []
+  },
+  "8e14a4c1fc144d0d816b1bcceb25bbed": {
+    "created": "2025-09-08 11:49:06",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "9d53c30ac5364c0387ca8d583d094655": {
+    "created": "2025-09-11 13:06:08",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "68620b98c8c44e51bdb174b43ed5a5e1": {
+    "created": "2025-09-11 13:06:26",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 1
+    },
+    "emotion_history": []
+  },
+  "434ea5fb943e4c6f8f69e6f046286cce": {
+    "created": "2025-09-17 10:54:16",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "ce3989bfef214c128c1fecd5c1537299": {
+    "created": "2025-09-17 10:54:33",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "bb7e9323f65c41089bb38740a7bac4f4": {
+    "created": "2025-09-18 11:03:43",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "4ddfdacf4e2e4226a112191aa6c43c32": {
+    "created": "2025-09-18 11:04:02",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "ea2c800c998a4b5a99fff131cf09738d": {
+    "created": "2025-09-24 10:09:58",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "116e2d17e04e45c69710801564fa94b0": {
+    "created": "2025-09-24 10:10:18",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "c1ef00575bc843dc8b88093713a714ad": {
+    "created": "2025-09-24 10:15:10",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "92ebe627806549a184f3347f1369fcee": {
+    "created": "2025-09-24 10:18:23",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "e3d7c75718da4ef9975c7144d8168d7c": {
+    "created": "2025-09-24 10:21:43",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "360f339c9e694556809f00cd273d6c61": {
+    "created": "2025-09-24 10:22:56",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "6a839fc1eb8046b099510fb1e28a7551": {
+    "created": "2025-09-24 10:30:34",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "23b3f31705404ec392ca5965f0065370": {
+    "created": "2025-09-24 10:30:49",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "595b1a339c5f4b17ab2df0601d1bce9c": {
+    "created": "2025-09-24 10:36:16",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "b111161bfdd74b428508104cb6dec56d": {
+    "created": "2025-09-24 10:51:07",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "216242303eab459e97b30c979c510b8b": {
+    "created": "2025-09-24 11:05:06",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "fe618a8c00f843369230a60635dbb45e": {
+    "created": "2025-09-24 11:06:32",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "0bd6156c22a04b89acadeba1427879b0": {
+    "created": "2025-09-24 11:09:09",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "678982f99cb04225904b1b1d84e558d5": {
+    "created": "2025-09-24 11:21:37",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "7660add187d743f18b2ad96ee90b2c21": {
+    "created": "2025-09-24 11:30:28",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "5ca1cf6834b74119832ac60a0b79f75b": {
+    "created": "2025-09-24 11:34:01",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "c5920fce215b41348b813b90ca239cfb": {
+    "created": "2025-09-24 11:41:50",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "9cbd31a373a5423c9729735b08caf4df": {
+    "created": "2025-09-24 11:42:58",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "eaf3eeab0531473e8c775691a0cf4563": {
+    "created": "2025-09-24 11:44:29",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "4389aaf7583645de8a1de49c383229a9": {
+    "created": "2025-09-24 11:45:33",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "8a17a4a4cf6c456da81ce7044cd20fa3": {
+    "created": "2025-09-25 10:03:33",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "9f3f7d3f7017445499998ad9ab0d4c2e": {
+    "created": "2025-09-25 10:03:46",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "642fbfbc691145428516bde41549038b": {
+    "created": "2025-09-25 10:12:55",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "50605ab22f0440b3bb1c680b60815c65": {
+    "created": "2025-09-25 11:41:31",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "dcba605b7d7c4161828010c91540327c": {
+    "created": "2025-09-25 11:46:08",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "e51e974fae0544c1975753692ccbfa0d": {
+    "created": "2025-09-25 11:51:12",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "b1014fe67e304b34baea313c840e4999": {
+    "created": "2025-09-25 11:55:02",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "089273c1f211463c8a245b6ab705944d": {
+    "created": "2025-09-25 12:01:09",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "f25949bbcc40451fbd3e4ecc41c61fae": {
+    "created": "2025-09-25 12:05:03",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "7b3f6ad10e4241ae844f92818000d39b": {
+    "created": "2025-09-25 12:24:20",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "753648114c3f4419ac04ecb3b2198779": {
+    "created": "2025-09-25 12:25:10",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "2a5e467dbe384efbad03d2b260e70995": {
+    "created": "2025-09-25 12:28:10",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "203ebbcfdc494bd58d6ded540420efa3": {
+    "created": "2025-09-25 12:50:13",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "32c2e45fe4794c9abbe94ef6255e8f66": {
+    "created": "2025-09-25 12:57:52",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "4c5dc1fc094042168e4438de282e12ce": {
+    "created": "2025-09-25 12:58:54",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "36374ddd9c204f7fbbef188f138bedae": {
+    "created": "2025-09-26 09:57:19",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "699ffe5a392a4bf28872c935c6f55878": {
+    "created": "2025-09-26 09:57:50",
+    "preferred_language": null,
+    "topics_count": {
+      "knowledge": 1
+    },
+    "emotion_history": []
+  },
+  "dc751de3b44249819e3f79ee85ae9a89": {
+    "created": "2025-09-26 21:58:05",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "ee0187a1c8554cdd88d0230a25cf798f": {
+    "created": "2025-09-26 21:58:20",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "44d9a94b15484a83b6a7fb0dec3258de": {
+    "created": "2025-09-27 10:01:43",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "da3756fa9b964f6192fc812256683160": {
+    "created": "2025-09-27 10:02:00",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "db6703ad4a544c719e57e23630a8437d": {
+    "created": "2025-09-27 10:07:31",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "8989712b3d91412d8493cbcab78b576c": {
+    "created": "2025-09-27 14:00:17",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "a4de1ff07e4644a99dfeb0fe57b955fc": {
+    "created": "2025-09-27 14:00:38",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "b5917d6d61734a64bd0dd7d7caadc293": {
+    "created": "2025-09-27 14:12:42",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "10881041457d4d34a60d54b3f649db82": {
+    "created": "2025-09-27 14:12:57",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "94f32dd17cbb4a1496b16440a94e5c33": {
+    "created": "2025-09-27 15:40:22",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "ea824c0ad37641359a1e77d104e3c562": {
+    "created": "2025-09-27 16:10:28",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "86d7a8feb46142b0a1e23a57d79dd724": {
+    "created": "2025-09-27 16:10:48",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "f61a363b43ec4a789d3d6edb43aad503": {
+    "created": "2025-09-27 17:25:10",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "b37e1e2b259e458b892c9e3279d8328a": {
+    "created": "2025-09-27 17:25:27",
+    "preferred_language": "ta",
+    "topics_count": {},
+    "emotion_history": [
+      {
+        "emotion": "sad",
+        "at": "2025-09-27 17:31:32"
+      }
+    ]
+  },
+  "c974a0d51eb04b4d8ef2440c158ac6ad": {
+    "created": "2025-09-27 17:33:19",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "93b774abd8e9406b8b3dbedd1f9b0fbe": {
+    "created": "2025-09-27 17:35:10",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": [
+      {
+        "emotion": "sad",
+        "at": "2025-09-27 17:35:44"
+      }
+    ]
+  },
+  "a0dfc6108b6e47639c3d54245b6f8a1c": {
+    "created": "2025-09-27 17:42:09",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "8fde7f11451143799dc95e62fa62fc98": {
+    "created": "2025-09-27 17:44:03",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "9d1e891853634397b7ee117e50deae9e": {
+    "created": "2025-09-27 17:45:33",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "35ea54d582ba4a8d869e74cdd04706e9": {
+    "created": "2025-09-27 21:34:08",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "3106cc62d3224b3f9bd2c85622ead8f9": {
+    "created": "2025-09-27 21:34:24",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "a2757b8a7b544d2aab04b488418ac5ac": {
+    "created": "2025-09-27 21:48:05",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "32ce83b2556246c6b367300a0925289d": {
+    "created": "2025-09-29 10:12:50",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "0818f57e114648f3ba0a087b41766bd4": {
+    "created": "2025-09-29 10:13:05",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "c482f8893cbc4ca7902adac52fe35833": {
+    "created": "2025-09-29 10:31:26",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "ae8f2d8d883946d6b7c95d2c75d653ab": {
+    "created": "2025-09-30 20:52:29",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "08f91ccfffba4d0db7518392ab88d7f1": {
+    "created": "2025-09-30 20:52:51",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "7f1d00adde844ed29ceea612a971bfa7": {
+    "created": "2025-09-30 21:00:40",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "c17d9c64447747109e392c5a47e3b96c": {
+    "created": "2025-10-01 20:30:39",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "51d9ba61b47c4facb38a1cc463943062": {
+    "created": "2025-10-01 20:30:57",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "fc1dfab189d242debb1cc7619a2af817": {
+    "created": "2025-10-04 16:18:50",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "b6f80ace0065470aaedfe2da02cc676b": {
+    "created": "2025-10-04 16:19:08",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "d1bc764f6762400199299356a45cc6ce": {
+    "created": "2025-10-05 21:55:57",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "ed3b12d7005643fdaee414dc8d939754": {
+    "created": "2025-10-05 21:56:14",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "d93250911beb4439b4817c062d71a042": {
+    "created": "2025-10-06 12:46:53",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "9d10701cd9334a09ab155f1a9331526c": {
+    "created": "2025-10-06 12:47:07",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "7831c60aa1174260890d53ea510dd024": {
+    "created": "2025-10-08 12:16:26",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "600dfde8ed9a4f9980574b90b39e756c": {
+    "created": "2025-10-08 12:16:43",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "5799c898cd094f7198213f752a8cbd07": {
+    "created": "2025-10-09 17:45:26",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "f007096552ab460994b0c24fc6f2061f": {
+    "created": "2025-10-09 17:45:43",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "e1af18d5877843f2a7b2317a7bb50b35": {
+    "created": "2025-10-13 14:47:21",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "6f307dab015b4e1caa025f5797aad356": {
+    "created": "2025-10-13 14:47:36",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "b35b2b5ee5664758be9203821c2f3911": {
+    "created": "2025-10-13 14:50:23",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "aa2ef20920554321a94fda7398e4f979": {
+    "created": "2025-10-13 14:57:07",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "e10f49fcdb7a41339aa3f112126fca51": {
+    "created": "2025-10-13 15:04:07",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "db3a7fc1a1204d12b9946c6b67e27872": {
+    "created": "2025-10-14 10:30:47",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "01c147ed6ddc411498a0a6c3eefe19c7": {
+    "created": "2025-10-14 10:31:03",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": [
+      {
+        "emotion": "happy",
+        "at": "2025-10-14 10:41:35"
+      }
+    ]
+  },
+  "464d4fe6590947248fd73f5b9d0e03e3": {
+    "created": "2025-10-14 11:56:37",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "7df155194199400cacff33f362fba30a": {
+    "created": "2025-10-14 20:44:49",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "a4293cbf3e624177b556d3192abda2c7": {
+    "created": "2025-10-14 20:45:02",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "306d6c9a032c4d1390b3302a20a82429": {
+    "created": "2025-10-16 14:34:10",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "9645f6ac1ec5471d90f619188dc8656e": {
+    "created": "2025-10-16 14:34:25",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "ad813a78e0f3495b8f26e936bdb90322": {
+    "created": "2025-10-16 21:17:32",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "efa8c29bb21c4a529ba5a0ff1e9a6fe5": {
+    "created": "2025-10-16 21:17:47",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "65e7904a875f4944b9860e7328be12ce": {
+    "created": "2025-10-16 21:42:25",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "ac85e24b5a3444bdaecf96489aff0faa": {
+    "created": "2025-10-17 10:05:37",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "70e2cfe285bf4d95bac5327ef76c9b28": {
+    "created": "2025-10-17 10:05:53",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "6e0e88a012684873ba0ba2afb2e01231": {
+    "created": "2025-10-17 10:08:35",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "593485b569944a319d1b5639f1e9534f": {
+    "created": "2025-10-17 10:08:50",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "0365d0fb4c014f0388677984a1e802ab": {
+    "created": "2025-10-17 12:35:36",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "3f73c87665654d51959dec04645e90a0": {
+    "created": "2025-10-17 12:35:52",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "c3665720a0d64426bfa41a6f8a9f3a8b": {
+    "created": "2025-10-17 12:42:53",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "ed5474dfc9264139b3e0d24eabaae16a": {
+    "created": "2025-10-17 12:43:12",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "78e370daa983425292db0b184d38d375": {
+    "created": "2025-10-17 13:34:41",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "8cb8f40448ef4b89908faec3b7aec16a": {
+    "created": "2025-10-17 13:34:55",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "c0aedc89cb51498b97758955e1db060e": {
+    "created": "2026-02-17 18:10:14",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "6fe79a9a1583419a8658af89fe206b0d": {
+    "created": "2026-02-17 18:10:28",
+    "preferred_language": "en",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "829f87053da5499183aed16c85e7cb3e": {
+    "created": "2026-06-24 16:52:29",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "10c489984166495eb9f97478f446b0a0": {
+    "created": "2026-06-24 16:52:47",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 3
+    },
+    "emotion_history": []
+  },
+  "a44b76ae74ff436b970dfcee13426b1e": {
+    "created": "2026-07-22 14:33:17",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "5351f263d3b84432ac9d6316ecb0cd52": {
+    "created": "2026-07-22 14:33:35",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "a0fa40c9b3754caabe4c9ebf258f3a2c": {
+    "created": "2026-08-12 20:02:21",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "e8c8b120d9bc43ef8330a2ff7b401d57": {
+    "created": "2026-08-12 20:02:41",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 6
+    },
+    "emotion_history": [
+      {
+        "emotion": "sad",
+        "at": "2026-08-12 20:18:33"
+      }
+    ]
+  },
+  "c49b63108a644ea0889c3cd203f250b7": {
+    "created": "2026-08-13 10:01:25",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "4a3a479fd8ee42b08681d96984128499": {
+    "created": "2026-08-13 10:01:43",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 2
+    },
+    "emotion_history": []
+  },
+  "268892e453744e3ebd035b3021717111": {
+    "created": "2026-08-13 10:23:32",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "66ec21e1e530486a97b6b452894aa10d": {
+    "created": "2026-08-13 10:23:53",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "2bf7b4621d2142e1a9e37fdcff93c970": {
+    "created": "2026-11-14 13:57:23",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "f83b35d708254cfaa471d541096c9432": {
+    "created": "2026-11-14 13:57:53",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 1
+    },
+    "emotion_history": []
+  },
+  "2de8f4d9643d4981b6fd89898d4bfebf": {
+    "created": "2026-11-14 14:02:05",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "e16343be4e2a496ca76a4b0d4fc7a0a8": {
+    "created": "2026-11-14 14:02:32",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 2
+    },
+    "emotion_history": []
+  },
+  "5d1daf8c46434e8c9e821af82754df45": {
+    "created": "2026-11-14 14:13:03",
+    "preferred_language": null,
+    "topics_count": {
+      "knowledge": 1
+    },
+    "emotion_history": []
+  },
+  "5ff56238b9904a11bafc19fcc6fac9e3": {
+    "created": "2026-11-14 14:21:20",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "ed5debfb148943a7bc9e5f99a6e01937": {
+    "created": "2026-11-14 14:23:11",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "fefa2bfab8f8466b9309074e7f852075": {
+    "created": "2026-11-14 14:25:09",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "0566aa8e869742178cc63d78705c881c": {
+    "created": "2026-11-14 14:25:35",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 2
+    },
+    "emotion_history": []
+  },
+  "7509d0b9e2d04ee397e4762e333b9fb9": {
+    "created": "2026-11-14 14:33:15",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "57dcb3966ad243bf8911a553bb82b987": {
+    "created": "2026-11-14 14:33:46",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "7c9042aec6a04966a535e2b14a124c70": {
+    "created": "2026-11-14 14:34:30",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 6
+    },
+    "emotion_history": [
+      {
+        "emotion": "sad",
+        "at": "2026-11-14 14:39:09"
+      }
+    ]
+  },
+  "82bb81daf54c44a5a3c46a0a26d084fc": {
+    "created": "2026-11-14 14:50:22",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "46f86b73cca6469aa83ea8a98f458683": {
+    "created": "2026-11-14 14:50:56",
+    "preferred_language": null,
+    "topics_count": {
+      "knowledge": 1
+    },
+    "emotion_history": []
+  },
+  "41747e237c574cceb759e1b02e02e46b": {
+    "created": "2026-11-14 14:59:40",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "b5beaa796955421baaa12154f5ec5016": {
+    "created": "2026-11-14 15:00:17",
+    "preferred_language": null,
+    "topics_count": {
+      "knowledge": 2
+    },
+    "emotion_history": []
+  },
+  "89af3a4508b1471382d19fe9e63d6f4e": {
+    "created": "2026-11-14 19:12:01",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "3848f7dd5e0f4b5c9a6b03c5861c6ab1": {
+    "created": "2026-11-14 19:12:32",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 4
+    },
+    "emotion_history": []
+  },
+  "93b2a425827747bfa97694aef36ed95b": {
+    "created": "2026-11-14 19:45:10",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "a9a69d6e90ee4d57b29787ca85a47995": {
+    "created": "2026-11-14 19:56:18",
+    "preferred_language": "en",
+    "topics_count": {
+      "knowledge": 3
+    },
+    "emotion_history": []
+  },
+  "f9ce461d9c60434d90d9785c6ecb0cc2": {
+    "created": "2026-11-14 20:20:51",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "65b938ff98de41eeb209f10fa22401bd": {
+    "created": "2026-11-14 20:21:00",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "249": {
+    "created": "2026-11-14 20:21:47",
+    "preferred_language": "english",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "aecd9745baff43829415d8ae3d2961fa": {
+    "created": "2026-11-14 20:24:49",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "64f8519bab284adda53dd17577074b54": {
+    "created": "2026-11-14 20:24:56",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "250": {
+    "created": "2026-11-14 20:25:18",
+    "preferred_language": "english",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "b330c9c228bb481c89615b5c136dd393": {
+    "created": "2026-11-14 20:31:23",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "afe54d3487a94397973157dd6e0f8ee2": {
+    "created": "2026-11-14 20:35:42",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "07a6d2e4fd874884adb37d96a7a6402d": {
+    "created": "2026-11-14 20:35:49",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "251": {
+    "created": "2026-11-14 20:35:59",
+    "preferred_language": "english",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "b7143f15ad434b8eb94305af6222e0bc": {
+    "created": "2026-11-14 21:00:18",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "4024ae65e45e4457a1702ff95532e36e": {
+    "created": "2026-11-14 21:00:26",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "252": {
+    "created": "2026-11-14 21:00:36",
+    "preferred_language": "english",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "fedad28006704b469296c7ed5097f636": {
+    "created": "2026-11-14 21:03:04",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "a19b072b35b54b7f9b0c63f0cdebe22d": {
+    "created": "2026-11-14 21:03:14",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "248": {
+    "created": "2026-11-14 21:03:48",
+    "preferred_language": "english",
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "e9b1190d688d473cbef9efd40ba19412": {
+    "created": "2026-11-14 21:29:01",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "cefd7279ead340e2b987e8ad9dbb0188": {
+    "created": "2026-11-14 21:29:10",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "85a963a93b134350ad7784f0561ccb5a": {
+    "created": "2026-11-14 21:37:03",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "acb69aa8bda9406eb04446e3f3c1c3c6": {
+    "created": "2026-11-15 16:42:43",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "164e6406f0db4be8a5842e6299c5e73e": {
+    "created": "2026-11-15 16:43:02",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "8580b96068424e15880cb568fcb3289f": {
+    "created": "2026-11-16 14:52:31",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  },
+  "e3839711588f4b018ab14feeae54f146": {
+    "created": "2026-11-16 14:52:44",
+    "preferred_language": null,
+    "topics_count": {},
+    "emotion_history": []
+  }
+}
